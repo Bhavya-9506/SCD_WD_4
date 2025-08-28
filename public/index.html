@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Tasks</h1>
+
+    <div id="taskList" class="task-list"></div>
+    <h2>Completed</h2>
+    <div id="completedList" class="task-list"></div>
+
+    <!-- Floating Button -->
+    <button class="fab" onclick="openTaskModal()">+</button>
+  </div>
+
+  <!-- Popup Modal -->
+  <div class="modal" id="taskModal">
+    <div class="modal-content">
+      <h3>Add Task</h3>
+      <input type="text" id="taskTitle" placeholder="Task title...">
+      <input type="datetime-local" id="taskDate">
+      <div class="modal-actions">
+        <button onclick="closeTaskModal()">Cancel</button>
+        <button onclick="addTask()">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
